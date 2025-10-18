@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Details - XYZ Furniture</title>
+    <link rel="icon" type="image/png" href="230681940.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="order.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="fas fa-couch"></i>
+        XYZ Furniture
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="collections.html">Collections</a></li>
+        <li><a href="livingroom.html">Living Room</a></li>
+        <li><a href="bedroom.html">Bedroom</a></li>
+        <li><a href="dining.html">Dining</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-icons">
+        <a href="search.html"><i class="fas fa-search"></i></a>
+        <a href="account.html"><i class="fas fa-user"></i></a>
+        <a href="order.html"><i class="fas fa-shopping-cart"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <div class="page-header-content">
+        <h1>Order Details</h1>
+        <ul class="breadcrumb">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="account.html">My Account</a></li>
+          <li class="active">Order</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order Details Section -->
+  <section class="order-details-section">
+    <div class="container">
+      <div class="order-container">
+        <!-- Order Summary -->
+        <div class="order-summary">
+          <div class="order-header-card">
+            <div class="order-info">
+              <h2>Order #BF2023-1245</h2>
+              <p class="order-date">Placed on October 15, 2025</p>
+              <div class="order-status-badge status-delivered">
+                <i class="fas fa-check-circle"></i>
+                Delivered
+              </div>
+            </div>
+            <div class="order-actions">
+              <button class="btn btn-outline" id="printOrder">
+                <i class="fas fa-print"></i> Print Order
+              </button>
+              <button class="btn" id="reorderBtn">
+                <i class="fas fa-redo"></i> Reorder
+              </button>
+            </div>
+          </div>
+
+          <!-- Order Progress -->
+          <div class="order-progress">
+            <h3>Order Status</h3>
+            <div class="progress-tracker">
+              <div class="progress-step completed">
+                <div class="step-icon">
+                  <i class="fas fa-shopping-cart"></i>
+                </div>
+                <div class="step-info">
+                  <div class="step-title">Order Placed</div>
+                  <div class="step-date">Oct 15, 2025</div>
+                </div>
+              </div>
+              <div class="progress-step completed">
+                <div class="step-icon">
+                  <i class="fas fa-cog"></i>
+                </div>
+                <div class="step-info">
+                  <div class="step-title">Processing</div>
+                  <div class="step-date">Oct 16, 2025</div>
+                </div>
+              </div>
+              <div class="progress-step completed">
+                <div class="step-icon">
+                  <i class="fas fa-shipping-fast"></i>
+                </div>
+                <div class="step-info">
+                  <div class="step-title">Shipped</div>
+                  <div class="step-date">Oct 18, 2025</div>
+                </div>
+              </div>
+              <div class="progress-step completed">
+                <div class="step-icon">
+                  <i class="fas fa-check-circle"></i>
+                </div>
+                <div class="step-info">
+                  <div class="step-title">Delivered</div>
+                  <div class="step-date">Oct 20, 2025</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Order Items -->
+          <div class="order-items-card">
+            <h3>Order Items</h3>
+            <div class="order-items-list">
+              <div class="order-item">
+                <div class="item-image">
+                  <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Premium Velvet Sofa">
+                </div>
+                <div class="item-details">
+                  <h4 class="item-name">Premium Velvet Sofa</h4>
+                  <p class="item-category">Living Room Furniture</p>
+                  <div class="item-specs">
+                    <span class="spec">Color: Navy Blue</span>
+                    <span class="spec">Fabric: Velvet</span>
+                  </div>
+                </div>
+                <div class="item-quantity">
+                  <span class="quantity">Qty: 1</span>
+                </div>
+                <div class="item-price">
+                  <span class="price">₹42,999</span>
+                </div>
+              </div>
+
+              <div class="order-item">
+                <div class="item-image">
+                  <img src="Coleridge_Coffee_Table_with_Shelf_square_acb624af-6b4a-41fc-8ed7-744f02bf6f6b_2048x.webp" alt="Coffee Table">
+                </div>
+                <div class="item-details">
+                  <h4 class="item-name">Solid Wood Coffee Table</h4>
+                  <p class="item-category">Living Room Furniture</p>
+                  <div class="item-specs">
+                    <span class="spec">Material: Solid Wood</span>
+                    <span class="spec">Finish: Walnut</span>
+                  </div>
+                </div>
+                <div class="item-quantity">
+                  <span class="quantity">Qty: 1</span>
+                </div>
+                <div class="item-price">
+                  <span class="price">₹18,499</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Order Actions -->
+          <div class="order-actions-card">
+            <h3>Order Actions</h3>
+            <div class="action-buttons">
+              <button class="btn btn-outline" id="trackOrder">
+                <i class="fas fa-map-marker-alt"></i> Track Shipment
+              </button>
+              <button class="btn btn-outline" id="returnOrder">
+                <i class="fas fa-undo"></i> Request Return
+              </button>
+              <button class="btn btn-outline" id="contactSupport">
+                <i class="fas fa-headset"></i> Contact Support
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Order Sidebar -->
+        <div class="order-sidebar">
+          <!-- Order Summary -->
+          <div class="sidebar-card">
+            <h3>Order Summary</h3>
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <span>₹61,498</span>
+            </div>
+            <div class="summary-row">
+              <span>Shipping</span>
+              <span>₹0</span>
+            </div>
+            <div class="summary-row">
+              <span>Tax</span>
+              <span>₹3,074</span>
+            </div>
+            <div class="summary-row total">
+              <span>Total</span>
+              <span>₹64,572</span>
+            </div>
+          </div>
+
+          <!-- Shipping Information -->
+          <div class="sidebar-card">
+            <h3>Shipping Information</h3>
+            <div class="address-info">
+              <h4>Sumit Singh</h4>
+              <p>123 Furniture Street<br>
+                 Sagar Tal<br>
+                 Gwalior, MP 474001<br>
+                 India</p>
+              <p class="contact-info">
+                <i class="fas fa-phone"></i> +91 7209066506<br>
+                <i class="fas fa-envelope"></i> sumit.singh@example.com
+              </p>
+            </div>
+          </div>
+
+          <!-- Delivery Information -->
+          <div class="sidebar-card">
+            <h3>Delivery Information</h3>
+            <div class="delivery-info">
+              <div class="info-item">
+                <i class="fas fa-truck"></i>
+                <div>
+                  <strong>Standard Delivery</strong>
+                  <p>Estimated delivery: 3-5 business days</p>
+                </div>
+              </div>
+              <div class="info-item">
+                <i class="fas fa-calendar-check"></i>
+                <div>
+                  <strong>Delivered On</strong>
+                  <p>October 20, 2025</p>
+                </div>
+              </div>
+              <div class="info-item">
+                <i class="fas fa-user-check"></i>
+                <div>
+                  <strong>Received By</strong>
+                  <p>Sumit Singh (Self)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Payment Information -->
+          <div class="sidebar-card">
+            <h3>Payment Information</h3>
+            <div class="payment-info">
+              <div class="payment-method">
+                <i class="fab fa-cc-visa"></i>
+                <div>
+                  <strong>Visa ending in 4242</strong>
+                  <p>Payment completed on Oct 15, 2025</p>
+                </div>
+              </div>
+              <div class="billing-address">
+                <h4>Billing Address</h4>
+                <p>Same as shipping address</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Related Products -->
+      <div class="related-products">
+        <h2>You Might Also Like</h2>
+        <div class="products-grid">
+          <div class="product-card">
+            <div class="product-img">
+              <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Sectional Sofa">
+            </div>
+            <div class="product-info">
+              <div class="product-category">Living Room</div>
+              <h3 class="product-title">L-Shaped Sectional Sofa</h3>
+              <div class="product-price">₹58,999</div>
+              <div class="product-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+                <span>(42 reviews)</span>
+              </div>
+              <div class="product-actions">
+                <a href="#" class="btn">Add to Cart</a>
+                <a href="#" class="btn btn-outline">Quick View</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img">
+              <img src="foxton-leather-recliner.webp" alt="Recliner Chair">
+            </div>
+            <div class="product-info">
+              <div class="product-category">Living Room</div>
+              <h3 class="product-title">Premium Recliner Chair</h3>
+              <div class="product-price">₹32,499</div>
+              <div class="product-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+                <span>(28 reviews)</span>
+              </div>
+              <div class="product-actions">
+                <a href="#" class="btn">Add to Cart</a>
+                <a href="#" class="btn btn-outline">Quick View</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img">
+              <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="TV Console">
+            </div>
+            <div class="product-info">
+              <div class="product-category">Living Room</div>
+              <h3 class="product-title">Modern TV Console</h3>
+              <div class="product-price">₹24,999</div>
+              <div class="product-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <span>(35 reviews)</span>
+              </div>
+              <div class="product-actions">
+                <a href="#" class="btn">Add to Cart</a>
+                <a href="#" class="btn btn-outline">Quick View</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Baba Furniture</h3>
+          <p>Creating beautiful spaces with handcrafted furniture since 1995. Quality craftsmanship and timeless designs for your home.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-pinterest"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="collections.html"><i class="fas fa-chevron-right"></i> Collections</a></li>
+            <li><a href="living-room.html"><i class="fas fa-chevron-right"></i> Living Room</a></li>
+            <li><a href="bedroom.html"><i class="fas fa-chevron-right"></i> Bedroom</a></li>
+            <li><a href="dining.html"><i class="fas fa-chevron-right"></i> Dining</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Customer Service</h3>
+          <ul class="footer-links">
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Delivery Information</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Returns & Exchanges</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> FAQs</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Warranty</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Contact Us</h3>
+          <ul class="footer-links">
+            <li><a href="#"><i class="fas fa-map-marker-alt"></i> Sagar Tal, Gwalior</a></li>
+            <li><a href="tel:+918319834847"><i class="fas fa-phone-alt"></i> +91 83198 34847</a></li>
+            <li><a href="mailto:info@XYZfurniture.co.in"><i class="fas fa-envelope"></i> info@XYZfurniture.co.in</a></li>
+            <li><a href="#"><i class="fas fa-clock"></i> Mon-Sat: 10AM - 7PM</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="copyright">
+        <p>&copy; 2025 XYZ Furniture. All rights reserved. Crafted with <i class="fas fa-heart" style="color: var(--accent);"></i> in Gwalior</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="order.js"></script>
+</body>
+</html>

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search Results - XYZ Furniture</title>
+    <link rel="icon" type="image/png" href="230681940.png">
+  <link rel="stylesheet" href="Search.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="fas fa-couch"></i>
+        XYZ Furniture
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="collections.html">Collections</a></li>
+        <li><a href="livingroom.html">Living Room</a></li>
+        <li><a href="bedroom.html">Bedroom</a></li>
+        <li><a href="dining.html">Dining</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-icons">
+        <a href="Search.html"><i class="fas fa-search"></i></a>
+        <a href="account.html"><i class="fas fa-user"></i></a>
+        <a href="order.html"><i class="fas fa-shopping-cart"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Search Bar -->
+  <section class="search-bar">
+    <div class="container">
+      <form class="search-container">
+        <input type="text" class="search-input" placeholder="Search for furniture, collections, or styles..." value="Sofa">
+        <button type="submit" class="search-btn">
+          <i class="fas fa-search"></i>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Search Results -->
+  <section class="search-results">
+    <div class="container">
+      <div class="results-header">
+        <div class="results-count">Showing 8 results for "Sofa"</div>
+        <div class="sort-options">
+          <label for="sort">Sort by:</label>
+          <select id="sort" class="sort-select">
+            <option value="popular">Most Popular</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="rating">Customer Rating</option>
+            <option value="newest">Newest Arrivals</option>
+          </select>
+        </div>
+      </div>
+      
+      <div class="products-grid">
+        <!-- Product 1 -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Premium Velvet Sofa">
+          </div>
+          <div class="product-info">
+            <div class="product-category">Living Room</div>
+            <h3 class="product-title">Premium Velvet Sofa</h3>
+            <div class="product-price">₹42,999</div>
+            <div class="product-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <span>(24 reviews)</span>
+            </div>
+            <div class="product-actions">
+              <a href="#" class="btn">Add to Cart</a>
+              <a href="#" class="btn btn-outline">View Details</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Product 2 -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Modular Sectional Sofa">
+          </div>
+          <div class="product-info">
+            <div class="product-category">Living Room</div>
+            <h3 class="product-title">Modular Sectional Sofa</h3>
+            <div class="product-price">₹67,999</div>
+            <div class="product-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+              <span>(18 reviews)</span>
+            </div>
+            <div class="product-actions">
+              <a href="#" class="btn">Add to Cart</a>
+              <a href="#" class="btn btn-outline">View Details</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Product 3 -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="foxton-leather-recliner.webp" alt="Leather Recliner Sofa">
+          </div>
+          <div class="product-info">
+            <div class="product-category">Living Room</div>
+            <h3 class="product-title">Leather Recliner Sofa</h3>
+            <div class="product-price">₹35,999</div>
+            <div class="product-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <span>(32 reviews)</span>
+            </div>
+            <div class="product-actions">
+              <a href="#" class="btn">Add to Cart</a>
+              <a href="#" class="btn btn-outline">View Details</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Product 4 -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Loveseat Sofa">
+          </div>
+          <div class="product-info">
+            <div class="product-category">Living Room</div>
+            <h3 class="product-title">Loveseat Sofa</h3>
+            <div class="product-price">₹28,499</div>
+            <div class="product-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <span>(15 reviews)</span>
+            </div>
+            <div class="product-actions">
+              <a href="#" class="btn">Add to Cart</a>
+              <a href="#" class="btn btn-outline">View Details</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Product 5 -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Modern Fabric Sofa">
+          </div>
+          <div class="product-info">
+            <div class="product-category">Living Room</div>
+            <h3 class="product-title">Modern Fabric Sofa</h3>
+            <div class="product-price">₹38,999</div>
+            <div class="product-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+              <span>(21 reviews)</span>
+            </div>
+            <div class="product-actions">
+              <a href="#" class="btn">Add to Cart</a>
+              <a href="#" class="btn btn-outline">View Details</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Product 6 -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Contemporary Sectional">
+          </div>
+          <div class="product-info">
+            <div class="product-category">Living Room</div>
+            <h3 class="product-title">Contemporary Sectional</h3>
+            <div class="product-price">₹75,999</div>
+            <div class="product-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <span>(28 reviews)</span>
+            </div>
+            <div class="product-actions">
+              <a href="#" class="btn">Add to Cart</a>
+              <a href="#" class="btn btn-outline">View Details</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Product 7 -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Mid-Century Sofa">
+          </div>
+          <div class="product-info">
+            <div class="product-category">Living Room</div>
+            <h3 class="product-title">Mid-Century Sofa</h3>
+            <div class="product-price">₹45,999</div>
+            <div class="product-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+              <span>(19 reviews)</span>
+            </div>
+            <div class="product-actions">
+              <a href="#" class="btn">Add to Cart</a>
+              <a href="#" class="btn btn-outline">View Details</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Product 8 -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Traditional Sofa Set">
+          </div>
+          <div class="product-info">
+            <div class="product-category">Living Room</div>
+            <h3 class="product-title">Traditional Sofa Set</h3>
+            <div class="product-price">₹89,999</div>
+            <div class="product-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <span>(36 reviews)</span>
+            </div>
+            <div class="product-actions">
+              <a href="#" class="btn">Add to Cart</a>
+              <a href="#" class="btn btn-outline">View Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="pagination">
+        <a href="#" class="active">1</a>
+        <a href="#">2</a>
+        <a href="#">3</a>
+        <a href="#"><i class="fas fa-chevron-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- No Results Example (Hidden) -->
+  <section class="no-results">
+    <div class="container">
+      <div class="no-results-icon">
+        <i class="fas fa-search"></i>
+      </div>
+      <h2>No Results Found</h2>
+      <p>We couldn't find any items matching your search. Try adjusting your search terms or browse our collections.</p>
+      <a href="collections.html" class="btn">Browse Collections</a>
+      
+      <div class="search-suggestions">
+        <h3 class="suggestions-title">Popular Searches:</h3>
+        <div class="suggestion-tags">
+          <a href="#" class="suggestion-tag">Sofa</a>
+          <a href="#" class="suggestion-tag">Dining Table</a>
+          <a href="#" class="suggestion-tag">Bed</a>
+          <a href="#" class="suggestion-tag">Wardrobe</a>
+          <a href="#" class="suggestion-tag">Coffee Table</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>XYZ Furniture</h3>
+          <p>Creating beautiful spaces with handcrafted furniture since 1995. Quality craftsmanship and timeless designs for your home.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-pinterest"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="collections.html"><i class="fas fa-chevron-right"></i> Collections</a></li>
+            <li><a href="living-room.html"><i class="fas fa-chevron-right"></i> Living Room</a></li>
+            <li><a href="bedroom.html"><i class="fas fa-chevron-right"></i> Bedroom</a></li>
+            <li><a href="dining.html"><i class="fas fa-chevron-right"></i> Dining</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Customer Service</h3>
+          <ul class="footer-links">
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Delivery Information</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Returns & Exchanges</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> FAQs</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Warranty</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Contact Us</h3>
+          <ul class="footer-links">
+            <li><a href="#"><i class="fas fa-map-marker-alt"></i> Sagar Tal, Gwalior</a></li>
+            <li><a href="tel:+918319834847"><i class="fas fa-phone-alt"></i> +91 83198 34847</a></li>
+            <li><a href="mailto:info@XYZfurniture.co.in"><i class="fas fa-envelope"></i> info@XYZfurniture.co.in</a></li>
+            <li><a href="#"><i class="fas fa-clock"></i> Mon-Sat: 10AM - 7PM</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="copyright">
+        <p>&copy; 2025 XYZ Furniture. All rights reserved. Crafted with <i class="fas fa-heart" style="color: var(--accent);"></i> in Gwalior</p>
+      </div>
+    </div>
+  </footer>
+        <script src="Search.js"></script>
+</body>
+</html>
